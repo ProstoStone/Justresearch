@@ -41,3 +41,10 @@ h1 { margin-bottom: .28em; }
 .findings h2 { margin-top: 0; color: var(--accent); }
 .findings p { margin-bottom: 1.15em; }
 .findings strong { font-weight: bold; }
+
+.findings .basis, .reference { font: .96rem/1.53 system-ui, sans-serif; color: #4a5049; }
+.findings .basis { margin: 0 0 1.65rem; }
+.reference { display: block; margin-top: .55rem; padding-left: .95rem; border-left: 2px solid #d3ccbd; }
+.reference a { font-weight: 550; }
+.findings p + p { margin-top: 1.55em; }
+.reference .lines { white-space: nowrap; }
