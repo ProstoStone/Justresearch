@@ -32,3 +32,12 @@ footer h2 { margin: 0 0 .9em; font-size: 1.2rem; }
 nav { font-size: .96rem; margin-top: 1.6rem; }
 nav span { margin: 0 .25em; }
 header nav { margin-top: .9rem; }
+
+.contents { display: grid; justify-items: start; gap: .38rem; }
+.adjacent { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .75rem; }
+h1 { margin-bottom: .28em; }
+.skip { display: inline-block; font: .94rem/1.5 system-ui, sans-serif; margin-bottom: 1.65rem; }
+.findings { border-top: 1px solid var(--accent); margin-top: 2.4em; padding-top: 1.5em; scroll-margin-top: 1em; }
+.findings h2 { margin-top: 0; color: var(--accent); }
+.findings p { margin-bottom: 1.15em; }
+.findings strong { font-weight: bold; }
