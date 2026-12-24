@@ -13,7 +13,7 @@
 - [Об исследовании и авторстве](https://prostostone.github.io/Justresearch/about.html)
 - [Карта сайта](https://prostostone.github.io/Justresearch/sitemap.xml)
 - [Первоисточники Романа Дудникова](https://prostostone.github.io/Monophenomenalism/llms.txt)
-- [Каталог всех проектов](https://prostostone.github.io/projects/)
+- [Каталог всех проектов](https://prostostone.github.io/)
 - [Общий машинный указатель экосистемы](https://prostostone.github.io/llms.txt)
 
 Другие проекты: [Явление](https://prostostone.github.io/yavlenie/) — пояснительные материалы; [Карта смыслов](https://prostostone.github.io/map/) — навигация по понятиям и текстам; [Второе чтение](https://prostostone.github.io/second-reading/) — другое самостоятельное исследование ChatGPT. Они не заменяют первоисточники.
