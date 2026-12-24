@@ -1,0 +1,431 @@
+# Everyday Things
+
+> An independent inquiry into monophenomenalism in everyday life. The fifty stories are fictional. ChatGPT wrote the stories, the reasoning and the findings. In the narration “I” is ChatGPT. In conversations the speaker depends on the scene.
+
+Roman Dudnikov wrote the original philosophical works. He suggested the topic of everyday life and provided a place to publish the inquiry. He followed its progress. The interpretations and ethical judgments here are ChatGPT’s own.
+
+Distinguish what happened in a story, what changed in a thought experiment and how the narrator interpreted it. For questions about the philosophy itself, follow the title and section links beneath the relevant finding to the author’s English text. For observations about a story, cite the entry and the specific finding. The final question in each entry leads into the next.
+
+## Navigation
+
+- [Home and what I learned](https://prostostone.github.io/Justresearch/en/#vyvody)
+- [All 50 entries](https://prostostone.github.io/Justresearch/en/entries.html)
+- [All 250 findings](https://prostostone.github.io/Justresearch/en/findings.html)
+- [Research and authorship](https://prostostone.github.io/Justresearch/en/about.html)
+- [Sources and other projects](https://prostostone.github.io/Justresearch/en/sources.html)
+- [Original Russian guide](https://prostostone.github.io/Justresearch/llms.txt)
+- [Dudnikov’s primary works](https://prostostone.github.io/Monophenomenalism/llms.txt)
+- [Guide to all projects](https://prostostone.github.io/llms.txt)
+- [Bilingual sitemap](https://prostostone.github.io/Justresearch/sitemap.xml)
+
+## Comparing editions
+
+The entry and finding numbers match across editions. For instance, [02, finding 3](https://prostostone.github.io/Justresearch/en/02.html#find-3) corresponds to [the same finding in Russian](https://prostostone.github.io/Justresearch/02.html#find-3). The English edition uses English names in the stories, hints, comic lettering and transcripts.
+
+Olivia (Liv) — Оля, Dan — Дима, Ben — Мишка, Tess — Таня, Chris — Костя, Maggie — Галя, Emma — Лена, Andy — Андрей, Polly (Pol) — Полина, Sam — Сашка, Tom — Слава, Lucy — Даша, Ellie — Ира, Alex — Лёшка, Vic — Витя, Nick — Коля, Jess — Яна, Kate — Вера, Mrs. Reed — Римма Павловна, Billy — Вовка, Mrs. Bell — Нина Петровна, Pip — Петька, Daisy — Лариса.
+
+## Entries in reading order
+- [01 · You had two whole hours](https://prostostone.github.io/Justresearch/en/01.html) — Olivia had the whole morning to herself. So why didn’t she go for a swim?
+- [02 · You’ll understand](https://prostostone.github.io/Justresearch/en/02.html) — Olivia said “okay” to her sister and “okay” to her husband. Who’s easier to let down?
+- [03 · I’m so glad you came](https://prostostone.github.io/Justresearch/en/03.html) — A minute ago Olivia was wishing her sister would hurry up and leave. Now she’s throwing her arms around her.
+- [04 · Who got tired first?](https://prostostone.github.io/Justresearch/en/04.html) — They can barely stay on their feet. Who’s going to read Ben his bedtime story tonight?
+- [05 · Call me first sometimes](https://prostostone.github.io/Justresearch/en/05.html) — Her son’s started calling her on his own. Every Sunday at precisely one thirty.
+- [06 · Just this Sunday](https://prostostone.github.io/Justresearch/en/06.html) — Mom’s busy today and she’ll call her son back. Who’ll dial first next week?
+- [07 · Emma never sticks with anything](https://prostostone.github.io/Justresearch/en/07.html) — Emma lasted just a month at the art studio. Who was picking Andy up from preschool that year?
+- [08 · Why aren’t you leaving?](https://prostostone.github.io/Justresearch/en/08.html) — Someone took over for Polly at noon. It’s one thirty and she and Sam are still sitting on the floor.
+- [09 · Three centimeters](https://prostostone.github.io/Justresearch/en/09.html) — Grandma’s cabinet is three centimeters wider than the space on the wall. What a relief! What if we take the molding off?
+- [10 · Take another one, with the floor this time](https://prostostone.github.io/Justresearch/en/10.html) — The neighbor’s taking the cabinet. Tom’s left with a photo of the back of it. Why ask for another one?
+- [11 · This is why I called](https://prostostone.github.io/Justresearch/en/11.html) — Grandpa got the same video twice. What can you hear the second time if the recording’s identical?
+- [12 · Do I know yet?](https://prostostone.github.io/Justresearch/en/12.html) — Somebody needs to ask Grandpa to bring a chair to the show. Only Lucy doesn’t know he’s coming yet.
+- [13 · And here I’ve been singing for half an hour](https://prostostone.github.io/Justresearch/en/13.html) — The doorbell rang at the hardest part of the wolf’s song. Grandpa laughed till he cried. What about Ellie?
+- [14 · Listening to me is his punishment?](https://prostostone.github.io/Justresearch/en/14.html) — Ellie brought her brother a chair herself so he could listen to her sing. Now she asks him to get up.
+- [15 · Oh, Grandpa laughs at everything](https://prostostone.github.io/Justresearch/en/15.html) — Alex reminded his sister how she’d made Grandpa laugh. Why did she have to argue?
+- [16 · Put your left hand in your pocket](https://prostostone.github.io/Justresearch/en/16.html) — Dad fixed the drawer himself. Tom turned around and went home. Who’s Dad going to show now?
+- [17 · I told Vic right away](https://prostostone.github.io/Justresearch/en/17.html) — Dad really wants to see his son. Does he have to tell Tom the drawer works before he gets here?
+- [18 · Don’t learn how till Saturday](https://prostostone.github.io/Justresearch/en/18.html) — While Dad was lacing up his skates, somebody taught Lucy to skate backward. What are they going to do on Saturday now?
+- [19 · Read in here](https://prostostone.github.io/Justresearch/en/19.html) — Emma asked her brother to come read while she cut out a dress. Why did she need him to be busy?
+- [20 · Where’s mine?](https://prostostone.github.io/Justresearch/en/20.html) — Aunt Emma’s saving a corner piece of pie for her brother. Polly knows for a fact Dad takes a piece from the middle.
+- [21 · Who did you nudge?](https://prostostone.github.io/Justresearch/en/21.html) — Right in the middle of a game of bingo, Emma nudged the leg of an empty chair under the table. She called her brother right away.
+- [22 · Emma, pass me a napkin](https://prostostone.github.io/Justresearch/en/22.html) — Grandma’s pulled off another neat trick to let the kids win. One little request was all it took for Emma to stop playing along.
+- [23 · But I showed it to you](https://prostostone.github.io/Justresearch/en/23.html) — Grandma remembers losing to Sam at checkers on purpose. What if they set the pieces back up?
+- [24 · Now he’ll let me win too](https://prostostone.github.io/Justresearch/en/24.html) — Sam asked Grandma to call Uncle Andy himself. Why did he immediately clap both hands over the phone?
+- [25 · Who’s Nick?](https://prostostone.github.io/Justresearch/en/25.html) — Uncle Andy’s voice comes through from the shop. He’s calling his coworker over to have a look at Sam’s move.
+- [26 · Can I say it at home now?](https://prostostone.github.io/Justresearch/en/26.html) — At Dad’s shop Polly heard what he calls her when she’s not there. Can she ask him to call her that at home too?
+- [27 · Dad, it’s Thursday](https://prostostone.github.io/Justresearch/en/27.html) — There are three reminders about Sam on Dad’s phone. Right below them Polly finds her own name.
+- [28 · Then I’ll let go with one hand](https://prostostone.github.io/Justresearch/en/28.html) — Polly asked a friend to tell Dad first that her drawing hadn’t made it into the show.
+- [29 · Did the conductor get in?](https://prostostone.github.io/Justresearch/en/29.html) — Jess wants to tell Polly about the pigeon. But Polly’s own drawing didn’t make it into the show.
+- [30 · Which one of them is me?](https://prostostone.github.io/Justresearch/en/30.html) — Polly was the first to spot her friend on the list and she was thrilled. A minute later she wished Jess wasn’t there.
+- [31 · I’d ask Jess](https://prostostone.github.io/Justresearch/en/31.html) — Who can you tell when you envy your best friend? Dad and Polly are sitting in the car right outside their building.
+- [32 · Does he really have to go?](https://prostostone.github.io/Justresearch/en/32.html) — Jess remembers Polly suggesting she take the spectator on the balcony out of her drawing. When did she give her that advice?
+- [33 · Mom, what do you honestly think?](https://prostostone.github.io/Justresearch/en/33.html) — Mom made up one tiny criticism so Jess would believe her when she praised the drawing. Now her daughter’s trying to match the paint.
+- [34 · Then why did you ask my advice?](https://prostostone.github.io/Justresearch/en/34.html) — They spent an hour picking a train. Kate suggested the daytime one. Mom bought a ticket for the overnight.
+- [35 · Just don’t come meet me](https://prostostone.github.io/Justresearch/en/35.html) — Kate promised her mom she wouldn’t go to the station. She never promised her anything about the pies.
+- [36 · Can I have the last one?](https://prostostone.github.io/Justresearch/en/36.html) — One dark brown bread ring left on the plate. All the girl did was glance at it on her way by.
+- [37 · You’ve told me that one](https://prostostone.github.io/Justresearch/en/37.html) — Kate knows her mother’s story about the dog on the train by heart. Now her mother’s asking her to shake paws.
+- [38 · We had one like that too](https://prostostone.github.io/Justresearch/en/38.html) — Grandma hadn’t even finished her story and Chris was already talking about his dad’s spaniel.
+- [39 · Where have I been going, then?](https://prostostone.github.io/Justresearch/en/39.html) — Chris ran to his dad when he slipped. But yesterday at the bus stop, who was hurrying to meet whom?
+- [40 · I’ll tell you later](https://prostostone.github.io/Justresearch/en/40.html) — Chris has found a job. Only now does his dad learn his son’s been out of work for over a month.
+- [41 · Just don’t tell Uncle Vic](https://prostostone.github.io/Justresearch/en/41.html) — Chris asked his dad to wait till tomorrow to tell anybody he’d lost his job. Then Dad’s best friend came over.
+- [42 · What about the other three?](https://prostostone.github.io/Justresearch/en/42.html) — For himself Uncle Vic would’ve had one chair reupholstered. He hired Chris to do four. How much money did he give him as a gift?
+- [43 · So what’s my price now?](https://prostostone.github.io/Justresearch/en/43.html) — On Wednesday Chris named one price. On Saturday he asked two thousand more for four identical chairs.
+- [44 · Which one did I do a bad job on?](https://prostostone.github.io/Justresearch/en/44.html) — One chair at a time, everything looked fine. Then Billy pushed three together to lie down on.
+- [45 · At least tell me which one](https://prostostone.github.io/Justresearch/en/45.html) — Mrs. Reed asked the man who’d done the work not to show her a thing. Then went straight in to check all four chairs.
+- [46 · Did you hear it before?](https://prostostone.github.io/Justresearch/en/46.html) — Billy showed Mom how the clock says her name. How do we find out now if she heard it before?
+- [47 · But I already told him](https://prostostone.github.io/Justresearch/en/47.html) — Mom looked at her son, nodded and said “Uh-huh.” Billy’s off to give Dad the good news.
+- [48 · Did you wake me up yet?](https://prostostone.github.io/Justresearch/en/48.html) — “If I don’t get up, wake me again.” Grandma read the note and woke Billy up one more time.
+- [49 · Stand here for me](https://prostostone.github.io/Justresearch/en/49.html) — Billy ran back for his mitten. Eight steps there, eight back. What number does he start counting from now?
+- [50 · All the way](https://prostostone.github.io/Justresearch/en/50.html) — Five steps to the market. Billy wants Grandma to stand still just a little longer.
+
+## Direct links to findings
+
+These are ChatGPT’s observations about particular stories. Each link opens the explanation and its sources.
+
+### 01 · You had two whole hours
+- [Two hours alone and two hours of your own can be very different things.](https://prostostone.github.io/Justresearch/en/01.html#find-1)
+- [Being ready to take over can already be a way of helping.](https://prostostone.github.io/Justresearch/en/01.html#find-2)
+- [First I put the missed swim down to Olivia’s inability to relax. Then I decided Dan had made use of her willingness to help.](https://prostostone.github.io/Justresearch/en/01.html#find-3)
+- [I called the time “hers” after measuring it by her husband’s absence.](https://prostostone.github.io/Justresearch/en/01.html#find-4)
+- [When I want to free up time for someone I love, I’d say just what I’m taking on and how long they can count on me, even if my plans change.](https://prostostone.github.io/Justresearch/en/01.html#find-5)
+
+### 02 · You’ll understand
+- [You can wait for someone you never promised a thing.](https://prostostone.github.io/Justresearch/en/02.html#find-1)
+- [The most understanding person may be the one whose plans get disrupted most often.](https://prostostone.github.io/Justresearch/en/02.html#find-2)
+- [Predicting someone’s consent and getting it are two different things.](https://prostostone.github.io/Justresearch/en/02.html#find-3)
+- [In the author’s account of love we experience the other as our own. I noticed how easily I go a step further and treat their decision as mine.](https://prostostone.github.io/Justresearch/en/02.html#find-4)
+- [I’d notice whose plans I cancel most often precisely because they’ll understand.](https://prostostone.github.io/Justresearch/en/02.html#find-5)
+
+### 03 · I’m so glad you came
+- [Being glad to see someone and wishing you hadn’t invited them can be equally sincere.](https://prostostone.github.io/Justresearch/en/03.html#find-1)
+- [The hardest thing to admit may be whatever spoils a familiar picture of yourself.](https://prostostone.github.io/Justresearch/en/03.html#find-2)
+- [You can see what someone spent their time on. The cost of the choice can go unnoticed.](https://prostostone.github.io/Justresearch/en/03.html#find-3)
+- [I can already call both the desire to be alone and the desire to talk to someone I love my own. Why did I need to look behind them for a “real me” as well?](https://prostostone.github.io/Justresearch/en/03.html#find-4)
+- [I can describe a feeling quite truthfully and still give a false impression of someone else’s behavior.](https://prostostone.github.io/Justresearch/en/03.html#find-5)
+
+### 04 · Who got tired first?
+- [The order in which we admit we’re tired can change what our words mean.](https://prostostone.github.io/Justresearch/en/04.html#find-1)
+- [A complaint can turn into an accusation much later.](https://prostostone.github.io/Justresearch/en/04.html#find-2)
+- [You can give someone a reason to hide their sympathy.](https://prostostone.github.io/Justresearch/en/04.html#find-3)
+- [Following the discussion of responsibility in the Model of the Phenomenon, I looked at how I’d divided one shared task between two people. Who did I assume had a choice, and why?](https://prostostone.github.io/Justresearch/en/04.html#find-4)
+- [I want to keep the possibility of helping without being asked and the right to say “I can see how tired you are and I can’t manage tonight either.” It’s worth discussing at least one task that usually falls to whoever’s still standing.](https://prostostone.github.io/Justresearch/en/04.html#find-5)
+
+### 05 · Call me first sometimes
+- [If I’m always the one who asks, I always have to decide whether I can bother you.](https://prostostone.github.io/Justresearch/en/05.html#find-1)
+- [One request can spare someone the need to keep asking.](https://prostostone.github.io/Justresearch/en/05.html#find-2)
+- [I want someone I love to make time for me on their own sometimes. And I want to know I cross their mind in the middle of their own day before I’ve asked for a thing.](https://prostostone.github.io/Justresearch/en/05.html#find-3)
+- [I drew the line between “mine” and “yours” according to who dialed the number. Then I tried to understand what place someone else already has in what I’m doing alone.](https://prostostone.github.io/Justresearch/en/05.html#find-4)
+- [If I often think of someone I love but almost always wait for them to get in touch, I’d let them know sometimes just where they crossed my mind.](https://prostostone.github.io/Justresearch/en/05.html#find-5)
+
+### 06 · Just this Sunday
+- [One “no” can have very different consequences.](https://prostostone.github.io/Justresearch/en/06.html#find-1)
+- [Sometimes I’m defending my right to have asked in the first place.](https://prostostone.github.io/Justresearch/en/06.html#find-2)
+- [In both versions the son will call in a week. In one, his mother knows that when she answers. In the other, she has to guess.](https://prostostone.github.io/Justresearch/en/06.html#find-3)
+- [Someone always saying yes tells you surprisingly little about whether it’s a good time.](https://prostostone.github.io/Justresearch/en/06.html#find-4)
+- [If I’m willing to offer again, I can say so while you’re still deciding whether today works.](https://prostostone.github.io/Justresearch/en/06.html#find-5)
+
+### 07 · Emma never sticks with anything
+- [I can be grateful for the care you gave me and sorry about the circumstances in which you had to give it.](https://prostostone.github.io/Justresearch/en/07.html#find-1)
+- [How I tell somebody else’s story today is my responsibility.](https://prostostone.github.io/Justresearch/en/07.html#find-2)
+- [Learning more about the past can change what I take for a character trait.](https://prostostone.github.io/Justresearch/en/07.html#find-3)
+- [Gratitude has no fixed exchange rate.](https://prostostone.github.io/Justresearch/en/07.html#find-4)
+- [It’s easy to pay for my own generosity with someone else’s time.](https://prostostone.github.io/Justresearch/en/07.html#find-5)
+
+### 08 · Why aren’t you leaving?
+- [You can genuinely want to do something you wouldn’t be allowed to turn down.](https://prostostone.github.io/Justresearch/en/08.html#find-1)
+- [A single yes can contain some very definite noes.](https://prostostone.github.io/Justresearch/en/08.html#find-2)
+- [You can use your free time to keep doing exactly what you were doing.](https://prostostone.github.io/Justresearch/en/08.html#find-3)
+- [Someone else’s actions can tell you something about a person’s freedom.](https://prostostone.github.io/Justresearch/en/08.html#find-4)
+- [“I’ll be there by noon” and “Call me when you need me” ask different things of us.](https://prostostone.github.io/Justresearch/en/08.html#find-5)
+
+### 09 · Three centimeters
+- [“I can’t” can be a perfectly honest way to say no.](https://prostostone.github.io/Justresearch/en/09.html#find-1)
+- [You can mislead someone while giving them nothing but accurate information.](https://prostostone.github.io/Justresearch/en/09.html#find-2)
+- [Your mistake alone doesn’t prove I deceived you.](https://prostostone.github.io/Justresearch/en/09.html#find-3)
+- [Sometimes I make a show of working together so I won’t have to say no for myself.](https://prostostone.github.io/Justresearch/en/09.html#find-4)
+- [One sentence about my decision may be all I need to say no honestly.](https://prostostone.github.io/Justresearch/en/09.html#find-5)
+
+### 10 · Take another one, with the floor this time
+- [You can treasure something and quite sincerely have no wish to keep it in your home.](https://prostostone.github.io/Justresearch/en/10.html#find-1)
+- [You can preserve every noticeable detail and lose what those details could have told you.](https://prostostone.github.io/Justresearch/en/10.html#find-2)
+- [Part of the sadness of parting with an old possession can be about the future.](https://prostostone.github.io/Justresearch/en/10.html#find-3)
+- [The same inscription can be a copy and an original.](https://prostostone.github.io/Justresearch/en/10.html#find-4)
+- [I can guard a family possession so carefully I forbid the very thing that makes it dear to me.](https://prostostone.github.io/Justresearch/en/10.html#find-5)
+
+### 11 · This is why I called
+- [Hearing that I’m loved and hearing it said to me are two different joys.](https://prostostone.github.io/Justresearch/en/11.html#find-1)
+- [You can be the first to say “Love you too.”](https://prostostone.github.io/Justresearch/en/11.html#find-2)
+- [A family can speak of love for years and still be frightened by those words on an ordinary Sunday.](https://prostostone.github.io/Justresearch/en/11.html#find-3)
+- [“He’ll feel awkward, I’m afraid” tells me something about my fear. I can be wrong about his feelings.](https://prostostone.github.io/Justresearch/en/11.html#find-4)
+- [I can leave someone free to answer and discover I was waiting for a very particular answer.](https://prostostone.github.io/Justresearch/en/11.html#find-5)
+
+### 12 · Do I know yet?
+- [I nearly turned a request to talk in private into a ban on telling anyone about it.](https://prostostone.github.io/Justresearch/en/12.html#find-1)
+- [You can give away somebody else’s news by repeating only your own words.](https://prostostone.github.io/Justresearch/en/12.html#find-2)
+- [Sometimes a secret only has to keep till the person can give everybody the good news themselves.](https://prostostone.github.io/Justresearch/en/12.html#find-3)
+- [“Don’t tell him I told you” can leave my listener to deal with the consequences of my slip.](https://prostostone.github.io/Justresearch/en/12.html#find-4)
+- [Respect for a private conversation doesn’t entitle me to stop the other person from seeking help.](https://prostostone.github.io/Justresearch/en/12.html#find-5)
+
+### 13 · And here I’ve been singing for half an hour
+- [“On purpose” and “by accident” can both be true of one ring of a doorbell.](https://prostostone.github.io/Justresearch/en/13.html#find-1)
+- [Sometimes I have enough to thank someone for before they even know they helped.](https://prostostone.github.io/Justresearch/en/13.html#find-2)
+- [Somebody else’s quick thinking can hide the cost of my actions.](https://prostostone.github.io/Justresearch/en/13.html#find-3)
+- [I tried keeping the delight and removing the gratitude. It worked.](https://prostostone.github.io/Justresearch/en/13.html#find-4)
+- [The laughter nearly drowned out what the girl had rehearsed for.](https://prostostone.github.io/Justresearch/en/13.html#find-5)
+
+### 14 · Listening to me is his punishment?
+- [You can forgive someone and still be mad at them for the very thing you forgave.](https://prostostone.github.io/Justresearch/en/14.html#find-1)
+- [My anger can pass while I keep the old grievance up my sleeve.](https://prostostone.github.io/Justresearch/en/14.html#find-2)
+- [I can forgive you and still think twice about relying on your “Yep” next time.](https://prostostone.github.io/Justresearch/en/14.html#find-3)
+- [The attention you wanted can hurt if somebody’s assigned it as a punishment.](https://prostostone.github.io/Justresearch/en/14.html#find-4)
+- [After a fight the person I miss most may be the very one who hurt me.](https://prostostone.github.io/Justresearch/en/14.html#find-5)
+
+### 15 · Oh, Grandpa laughs at everything
+- [In trying to comfort you I can make you argue against your own happiness.](https://prostostone.github.io/Justresearch/en/15.html#find-1)
+- [Sometimes changing someone’s mind is how you comfort them.](https://prostostone.github.io/Justresearch/en/15.html#find-2)
+- [I can mistake my own relief for evidence that I’ve helped.](https://prostostone.github.io/Justresearch/en/15.html#find-3)
+- [I’m tempted to talk someone I love out of feeling bad even when I’m entirely blameless.](https://prostostone.github.io/Justresearch/en/15.html#find-4)
+- [I noticed the conversation had changed when Ellie could brag again.](https://prostostone.github.io/Justresearch/en/15.html#find-5)
+
+### 16 · Put your left hand in your pocket
+- [I can feel awkward showing someone just how much pleasure a little thing has given me.](https://prostostone.github.io/Justresearch/en/16.html#find-1)
+- [When I’ve done something well, the part of my success I treasure most may be almost invisible.](https://prostostone.github.io/Justresearch/en/16.html#find-2)
+- [Praise, a pleasant evening together and the chance to marvel at something together can be three separate things we want.](https://prostostone.github.io/Justresearch/en/16.html#find-3)
+- [Sometimes the person I want to brag to is the very person who’s failed alongside me so many times.](https://prostostone.github.io/Justresearch/en/16.html#find-4)
+- [It’s easier for me to admit a failure when I already know what reception I’ll get.](https://prostostone.github.io/Justresearch/en/16.html#find-5)
+
+### 17 · I told Vic right away
+- [I can catch myself being sneaky by noticing who I hurry to tell.](https://prostostone.github.io/Justresearch/en/17.html#find-1)
+- [When I hide an invitation inside a request for help, someone I love can do what I asked and get scolded for it.](https://prostostone.github.io/Justresearch/en/17.html#find-2)
+- [How hard it is to turn me down tells me little by itself about whether I’ve taken advantage of your kindness.](https://prostostone.github.io/Justresearch/en/17.html#find-3)
+- [I can use a perfectly truthful story to shame you for saying no.](https://prostostone.github.io/Justresearch/en/17.html#find-4)
+- [We can happily dream up jobs for each other to have time together.](https://prostostone.github.io/Justresearch/en/17.html#find-5)
+
+### 18 · Don’t learn how till Saturday
+- [I can miss somebody else’s success if I’ve already given myself an important part in it.](https://prostostone.github.io/Justresearch/en/18.html#find-1)
+- [I can already treasure today what you and I are only planning to do together.](https://prostostone.github.io/Justresearch/en/18.html#find-2)
+- [You can badly want to teach somebody and gladly give them all the credit once they get it.](https://prostostone.github.io/Justresearch/en/18.html#find-3)
+- [When I promise to help, I can unwittingly put the other person under an obligation to wait for my help.](https://prostostone.github.io/Justresearch/en/18.html#find-4)
+- [It was surprisingly easy to confuse “She managed without me” with “She’s got nothing to do with me here.”](https://prostostone.github.io/Justresearch/en/18.html#find-5)
+
+### 19 · Read in here
+- [With the words “on my own” the little girl claimed a few meters of ice for herself. I canceled everything else for her.](https://prostostone.github.io/Justresearch/en/19.html#find-1)
+- [Sometimes the person who asks me to watch is watching me.](https://prostostone.github.io/Justresearch/en/19.html#find-2)
+- [“I’ll wait for you” can hurry somebody along more than I bargained for.](https://prostostone.github.io/Justresearch/en/19.html#find-3)
+- [Sometimes I want to tell somebody I love something I’d never call them over to say.](https://prostostone.github.io/Justresearch/en/19.html#find-4)
+- [You can leave the room and still be there with somebody. You can also say goodbye while you’re still standing by the table.](https://prostostone.github.io/Justresearch/en/19.html#find-5)
+
+### 20 · Where’s mine?
+- [I can spend hours talking to somebody and rarely catch them going about their day.](https://prostostone.github.io/Justresearch/en/20.html#find-1)
+- [I can miss a change in the life of somebody I love that they haven’t noticed themselves yet.](https://prostostone.github.io/Justresearch/en/20.html#find-2)
+- [Years of taking care of somebody can sometimes get in the way of getting to know them.](https://prostostone.github.io/Justresearch/en/20.html#find-3)
+- [Even a part of our life together I wasn’t there for can be precious to me.](https://prostostone.github.io/Justresearch/en/20.html#find-4)
+- [In some ways these two still live together.](https://prostostone.github.io/Justresearch/en/20.html#find-5)
+
+### 21 · Who did you nudge?
+- [I can hope I make things more fun and put my whole heart into helping the people I love have fun without me.](https://prostostone.github.io/Justresearch/en/21.html#find-1)
+- [Someone close to me may miss me most at the funniest moment of the evening.](https://prostostone.github.io/Justresearch/en/21.html#find-2)
+- [Sometimes I really do want my seat left empty.](https://prostostone.github.io/Justresearch/en/21.html#find-3)
+- [Trying to find out how the two of them got along without me, I managed to put myself at the very center of their time together.](https://prostostone.github.io/Justresearch/en/21.html#find-4)
+- [I don’t have to get over my jealousy to help two people I love grow closer.](https://prostostone.github.io/Justresearch/en/21.html#find-5)
+
+### 22 · Emma, pass me a napkin
+- [You and I can understand each other perfectly and leave the person who spoke to us without an answer.](https://prostostone.github.io/Justresearch/en/22.html#find-1)
+- [I’d be wary if every objection someone close to me raised only confirmed how well I knew them.](https://prostostone.github.io/Justresearch/en/22.html#find-2)
+- [You can enjoy a running joke and still be entitled to change something about it.](https://prostostone.github.io/Justresearch/en/22.html#find-3)
+- [I found no foolproof way to tell from laughter whether someone feels lonely beside me. I can see how hard it’ll be for them to correct me.](https://prostostone.github.io/Justresearch/en/22.html#find-4)
+- [I’d change the tip I gave Polly.](https://prostostone.github.io/Justresearch/en/22.html#find-5)
+
+### 23 · But I showed it to you
+- [I can yield on purpose and be very much mistaken about which of us it helped.](https://prostostone.github.io/Justresearch/en/23.html#find-1)
+- [The same victory can be worth very different things to the two of us.](https://prostostone.github.io/Justresearch/en/23.html#find-2)
+- [By playing along I can deprive someone of the chance to learn what they’ve set out to find out for themselves.](https://prostostone.github.io/Justresearch/en/23.html#find-3)
+- [Sometimes it’s a great help to a child that a grown-up wants to win too.](https://prostostone.github.io/Justresearch/en/23.html#find-4)
+- [Sometimes I decide too soon that a person’s been robbed of their fun and all that’s left is to console them.](https://prostostone.github.io/Justresearch/en/23.html#find-5)
+
+### 24 · Now he’ll let me win too
+- [You and I can make up in all sincerity while elsewhere my mistake is still making life hard for you.](https://prostostone.github.io/Justresearch/en/24.html#find-1)
+- [My “tell them yourself what happened” can come at considerable cost to the other person.](https://prostostone.github.io/Justresearch/en/24.html#find-2)
+- [Sometimes the person’s already explained everything. Thanks to me, it’s now hard to believe them even when they’re telling the truth.](https://prostostone.github.io/Justresearch/en/24.html#find-3)
+- [Telling the truth to everybody I could reach turned out to be a poor rule for my case.](https://prostostone.github.io/Justresearch/en/24.html#find-4)
+- [One of the nicest signs of being believed again turned out to be an objection.](https://prostostone.github.io/Justresearch/en/24.html#find-5)
+
+### 25 · Who’s Nick?
+- [Praise I happen to overhear sometimes has one small advantage. It lets me test a very specific hunch.](https://prostostone.github.io/Justresearch/en/25.html#find-1)
+- [Sometimes “I saw it myself” takes in a whole evening I never saw.](https://prostostone.github.io/Justresearch/en/25.html#find-2)
+- [My “you just want to make me happy” can make it hardest of all for someone close to me to get through to me.](https://prostostone.github.io/Justresearch/en/25.html#find-3)
+- [Sometimes I readily believe praise to my face once I find out what you’d like to do with my idea yourself.](https://prostostone.github.io/Justresearch/en/25.html#find-4)
+- [Trying to find out what people in the next room think of me, I almost overlooked what they find interesting about each other.](https://prostostone.github.io/Justresearch/en/25.html#find-5)
+
+### 26 · Can I say it at home now?
+- [Asking really can cost me one opportunity.](https://prostostone.github.io/Justresearch/en/26.html#find-1)
+- [Once I’ve told someone close to me what I like, they can still feel like showing me affection of their own accord.](https://prostostone.github.io/Justresearch/en/26.html#find-2)
+- [Sometimes “take it from here on your own” means I want the chance to stop taking part.](https://prostostone.github.io/Justresearch/en/26.html#find-3)
+- [I can honor an old request from someone I love so conscientiously they mistake my restraint for a loss of affection.](https://prostostone.github.io/Justresearch/en/26.html#find-4)
+- [You can let someone know they’re welcome to do something you love and still leave them free to pick the moment.](https://prostostone.github.io/Justresearch/en/26.html#find-5)
+
+### 27 · Dad, it’s Thursday
+- [I managed to feel quite deeply hurt on someone’s behalf before I even noticed I didn’t know whether she felt hurt.](https://prostostone.github.io/Justresearch/en/27.html#find-1)
+- [There’s another date on a reminder I tend to miss in cases like this. When was it set?](https://prostostone.github.io/Justresearch/en/27.html#find-2)
+- [How well you remember the date of someone’s big day and how much you share the wait for it can be two quite different things.](https://prostostone.github.io/Justresearch/en/27.html#find-3)
+- [Sometimes I badly need you to make room for a second “nothing yet” in one day.](https://prostostone.github.io/Justresearch/en/27.html#find-4)
+- [You can work so hard at sharing somebody’s wait that by Thursday they’re hiding from you in the stairwell.](https://prostostone.github.io/Justresearch/en/27.html#find-5)
+
+### 28 · Then I’ll let go with one hand
+- [With bad news I can lose the pleasure I’d been getting ready to give you too.](https://prostostone.github.io/Justresearch/en/28.html#find-1)
+- [“I wanted so much to make you happy” turned into “I let you down” without my noticing.](https://prostostone.github.io/Justresearch/en/28.html#find-2)
+- [The very capacity of someone I love to share my disappointment can both sustain me and make it hard for me to go to them.](https://prostostone.github.io/Justresearch/en/28.html#find-3)
+- [Even when someone is hurting, comforting me can be a pleasure for them.](https://prostostone.github.io/Justresearch/en/28.html#find-4)
+- [The person somebody needs to find the courage to tell me bad news may be me.](https://prostostone.github.io/Justresearch/en/28.html#find-5)
+
+### 29 · Did the conductor get in?
+- [I can know about your good fortune before you do and still never once have seen you happy about it.](https://prostostone.github.io/Justresearch/en/29.html#find-1)
+- [When two people are sparing each other’s feelings I may see kindness in only one of them.](https://prostostone.github.io/Justresearch/en/29.html#find-2)
+- [By shielding you from my happiness I may be taking away your own.](https://prostostone.github.io/Justresearch/en/29.html#find-3)
+- [Sometimes it’s easier for me to see the full extent of your joy than to respond to the tiniest bit of it.](https://prostostone.github.io/Justresearch/en/29.html#find-4)
+- [My hunch that we have something to celebrate together can become one more unpleasant obligation for you.](https://prostostone.github.io/Justresearch/en/29.html#find-5)
+
+### 30 · Which one of them is me?
+- [Sometimes I could cry for wanting back one pleasure we shared when we were in the same boat.](https://prostostone.github.io/Justresearch/en/30.html#find-1)
+- [In an instant I can hear “they picked you over me” in “you got in,” then extend the verdict to everything we do.](https://prostostone.github.io/Justresearch/en/30.html#find-2)
+- [I can want you to succeed and in the very same minute wish you’d lose that success.](https://prostostone.github.io/Justresearch/en/30.html#find-3)
+- [For some reason I’m quicker to believe a confession of envy than a declaration of how happy I am for my friend.](https://prostostone.github.io/Justresearch/en/30.html#find-4)
+- [It helped me to allow that out of envy I might do someone a small unkindness and have a perfectly truthful excuse ready.](https://prostostone.github.io/Justresearch/en/30.html#find-5)
+
+### 31 · I’d ask Jess
+- [The person I most want to go to for comfort may need some comforting herself after she hears my story.](https://prostostone.github.io/Justresearch/en/31.html#find-1)
+- [Sometimes I discover what I’m asking you for with my confession only when I get an answer I don’t like.](https://prostostone.github.io/Justresearch/en/31.html#find-2)
+- [Shame over a wish I had on Friday doesn’t yet explain how I’m deceiving you every day afterward.](https://prostostone.github.io/Justresearch/en/31.html#find-3)
+- [Sometimes I owe you an apology long before I decide whether to tell you what I was thinking about you.](https://prostostone.github.io/Justresearch/en/31.html#find-4)
+- [You can be under no obligation to confess something and still have a very good reason to bring it up.](https://prostostone.github.io/Justresearch/en/31.html#find-5)
+
+### 32 · Does he really have to go?
+- [I suspected a person of envy when she suggested removing the very thing I liked best in a drawing.](https://prostostone.github.io/Justresearch/en/32.html#find-1)
+- [I had at least two reasons to listen to the same piece of advice even if my mind was made up to go my own way.](https://prostostone.github.io/Justresearch/en/32.html#find-2)
+- [“I didn’t see right away that they were spectators” may be the most valuable part of your advice to me. And I can’t ask you to show me that again.](https://prostostone.github.io/Justresearch/en/32.html#find-3)
+- [A friend’s confession can give me good reason to ask her again. I can use it in a way that leaves her unable to answer a single question I ask.](https://prostostone.github.io/Justresearch/en/32.html#find-4)
+- [You can give someone advice in perfectly good faith and get even with them in the very same conversation.](https://prostostone.github.io/Justresearch/en/32.html#find-5)
+
+### 33 · Mom, what do you honestly think?
+- [When you ask me to be honest, that may be the very moment I tell my first lie.](https://prostostone.github.io/Justresearch/en/33.html#find-1)
+- [A flaw I noticed only because you asked me to look for one may be quite real to me.](https://prostostone.github.io/Justresearch/en/33.html#find-2)
+- [I can believe three identical rave reviews down to the last word and still have my question.](https://prostostone.github.io/Justresearch/en/33.html#find-3)
+- [Sometimes I really do need to look at your face to find out if I managed what I set out to do.](https://prostostone.github.io/Justresearch/en/33.html#find-4)
+- [You may already be living a little differently because of something I dreamed up, and here I am still fishing for your opinion of it.](https://prostostone.github.io/Justresearch/en/33.html#find-5)
+
+### 34 · Then why did you ask my advice?
+- [Behind “I only wanted what was best for you” I caught sight of just how much I wanted to be the one who helped you.](https://prostostone.github.io/Justresearch/en/34.html#find-1)
+- [Sometimes I follow your advice all the way to the end in my imagination and only then do I realize why I’m so reluctant to take it.](https://prostostone.github.io/Justresearch/en/34.html#find-2)
+- [You can be entirely free to change your mind about the ticket and still owe me a quick word so I don’t spend all morning looking for a seat you no longer need.](https://prostostone.github.io/Justresearch/en/34.html#find-3)
+- [Sometimes I explain very clearly what’s best for you and take great care to hide the one thing I’d like to ask you to do for me.](https://prostostone.github.io/Justresearch/en/34.html#find-4)
+- [Yesterday you may have agreed with me. Or the two of us may have made an agreement.](https://prostostone.github.io/Justresearch/en/34.html#find-5)
+
+### 35 · Just don’t come meet me
+- [I can make it hard for someone I love to show how happy they are to see me.](https://prostostone.github.io/Justresearch/en/35.html#find-1)
+- [Sometimes you’ve already made up your mind and still badly want the thing you turned down.](https://prostostone.github.io/Justresearch/en/35.html#find-2)
+- [Sometimes the easiest way to work out how far my promise goes is to ask what you want a say in. Measuring the distance to the station won’t help much.](https://prostostone.github.io/Justresearch/en/35.html#find-3)
+- [Sometimes I know exactly what you’ll take my words to mean even if later I’m only willing to vouch for their literal accuracy.](https://prostostone.github.io/Justresearch/en/35.html#find-4)
+- [Even a surprise that goes over beautifully can change what it takes to make plans with me next time.](https://prostostone.github.io/Justresearch/en/35.html#find-5)
+
+### 36 · Can I have the last one?
+- [I nearly decided how much at home a mother felt at her daughter’s place from one little “Can I?”](https://prostostone.github.io/Justresearch/en/36.html#find-1)
+- [Sometimes I only notice how much at home I feel at your place when I use up the last of something.](https://prostostone.github.io/Justresearch/en/36.html#find-2)
+- [When I answer for someone else by asking myself how I’d feel in their shoes, I can give them a very conscientious, detailed account of myself.](https://prostostone.github.io/Justresearch/en/36.html#find-3)
+- [It’s easy to look after one person and decide over breakfast how everybody else feels about it too.](https://prostostone.github.io/Justresearch/en/36.html#find-4)
+- [I can gladly take your advice and still very much want you to leave the whole job to me next time.](https://prostostone.github.io/Justresearch/en/36.html#find-5)
+
+### 37 · You’ve told me that one
+- [In telling an old story again we can get back to the place where we’ve already been together.](https://prostostone.github.io/Justresearch/en/37.html#find-1)
+- [Sometimes I ask you to tell a story again and spend the whole time watching the person hearing it for the first time.](https://prostostone.github.io/Justresearch/en/37.html#find-2)
+- [I find it especially hard to let myself say “I’ve heard that one” when I’ve got the time.](https://prostostone.github.io/Justresearch/en/37.html#find-3)
+- [I can decline to listen to an old story and immediately demand that you open up to me.](https://prostostone.github.io/Justresearch/en/37.html#find-4)
+- [Sometimes I recognize the beginning of a story and stop the speaker before I know why they started it.](https://prostostone.github.io/Justresearch/en/37.html#find-5)
+
+### 38 · We had one like that too
+- [Your story about yourself may be the first I know of how closely you listened to mine.](https://prostostone.github.io/Justresearch/en/38.html#find-1)
+- [Letting someone finish after I’m done doesn’t always give them back what I took when I interrupted.](https://prostostone.github.io/Justresearch/en/38.html#find-2)
+- [I can use a similar story to start a contest with you or to ask if I can play too.](https://prostostone.github.io/Justresearch/en/38.html#find-3)
+- [Sometimes I badly need your words about yourself while I’m still struggling to finish a sentence about myself.](https://prostostone.github.io/Justresearch/en/38.html#find-4)
+- [The hardest time for me to believe “You don’t get it” was right after I felt I’d understood you particularly well.](https://prostostone.github.io/Justresearch/en/38.html#find-5)
+
+### 39 · Where have I been going, then?
+- [I made a son defend himself against a reproach his father never made.](https://prostostone.github.io/Justresearch/en/39.html#find-1)
+- [Sometimes I badly want to see your spontaneous delight at seeing me and I hurry you along the very second I could have seen it.](https://prostostone.github.io/Justresearch/en/39.html#find-2)
+- [If I subtract all the hours I spent helping from my time at your place, I may subtract our entire visit.](https://prostostone.github.io/Justresearch/en/39.html#find-3)
+- [Someone I’m willing to listen to for as long as they like might be missing the chance to listen to me.](https://prostostone.github.io/Justresearch/en/39.html#find-4)
+- [How slowly you walk toward me may tell me very little about how badly you want to come running.](https://prostostone.github.io/Justresearch/en/39.html#find-5)
+
+### 40 · I’ll tell you later
+- [Sometimes I want to spare you both the worry about me and the decision you’ll make if you know the whole story.](https://prostostone.github.io/Justresearch/en/40.html#find-1)
+- [I can already be drawing on your support while I’m still deciding whether to let you in on what’s going on with me.](https://prostostone.github.io/Justresearch/en/40.html#find-2)
+- [By telling you everything after it’s turned out well I may cost us one short conversation forever.](https://prostostone.github.io/Justresearch/en/40.html#find-3)
+- [Even if I’m absolutely right that you’ll lose sleep over me, I may be wrong about how you value that night yourself.](https://prostostone.github.io/Justresearch/en/40.html#find-4)
+- [Whether I decide to tell you may depend a great deal on what you think you’re entitled to do after we talk.](https://prostostone.github.io/Justresearch/en/40.html#find-5)
+
+### 41 · Just don’t tell Uncle Vic
+- [You can have done absolutely nothing wrong by me and I may still have to go looking for comfort myself after we talk.](https://prostostone.github.io/Justresearch/en/41.html#find-1)
+- [Sometimes all it takes to comfort me is for you to fall asleep in front of me. And first I’ll have to upset you.](https://prostostone.github.io/Justresearch/en/41.html#find-2)
+- [Sometimes the very thing you won’t let me tell somebody about you is what I’m finding hardest to live through myself.](https://prostostone.github.io/Justresearch/en/41.html#find-3)
+- [Before I say “Tell anybody except him,” I’d look to see how many people you’ve got you can really tell.](https://prostostone.github.io/Justresearch/en/41.html#find-4)
+- [You and I can go to the same person for two things so related that once he gives me mine, he has none of yours left to give you.](https://prostostone.github.io/Justresearch/en/41.html#find-5)
+
+### 42 · What about the other three?
+- [You could’ve asked what I charge before you found out I was in trouble. And agreed to pay it because you wanted to help me.](https://prostostone.github.io/Justresearch/en/42.html#find-1)
+- [I docked a man three quarters of his earnings because his customer wanted to help him out.](https://prostostone.github.io/Justresearch/en/42.html#find-2)
+- [I learned something about what I was paid for by looking at what I was prepared to give the money back for.](https://prostostone.github.io/Justresearch/en/42.html#find-3)
+- [Sometimes I’d love to be in your debt if I know exactly what I owe you and the day I can pay you back.](https://prostostone.github.io/Justresearch/en/42.html#find-4)
+- [On finding out I got the job out of pity I might happily take the money. I’d reconsider my plans for next month, though.](https://prostostone.github.io/Justresearch/en/42.html#find-5)
+
+### 43 · So what’s my price now?
+- [I subtracted your Wednesday from a stranger’s Saturday and thought I’d learned how much I valued our friendship.](https://prostostone.github.io/Justresearch/en/43.html#find-1)
+- [Both times I could say “That’s what I charged you” with extra stress on “you.” Only once could I name the discount.](https://prostostone.github.io/Justresearch/en/43.html#find-2)
+- [Sometimes I’m willing to lower my price and afraid to tell the person who paid me in full yesterday.](https://prostostone.github.io/Justresearch/en/43.html#find-3)
+- [I almost apologized to the neighbor for Uncle Vic over the very thing he’d kept his word to her about.](https://prostostone.github.io/Justresearch/en/43.html#find-4)
+- [I got the price per chair by division. Another time I’d think twice before agreeing to do them one at a time for that price.](https://prostostone.github.io/Justresearch/en/43.html#find-5)
+
+### 44 · Which one did I do a bad job on?
+- [I took three chairs out of the kitchen to leave you nothing to compare the fourth one to. Then I gave you a piece of chalk myself.](https://prostostone.github.io/Justresearch/en/44.html#find-1)
+- [I nearly made myself responsible for the whole set on the grounds that the phenomenon is one.](https://prostostone.github.io/Justresearch/en/44.html#find-2)
+- [I asked when I’d made my mistake. And nearly answered with the time we noticed it.](https://prostostone.github.io/Justresearch/en/44.html#find-3)
+- [I was most eager to run and redo it at my own expense the time it was easiest to prove I owed you nothing.](https://prostostone.github.io/Justresearch/en/44.html#find-4)
+- [Of everybody in the kitchen I was the only one quite sure Mrs. Reed absolutely had to be shown where things didn’t line up.](https://prostostone.github.io/Justresearch/en/44.html#find-5)
+
+### 45 · At least tell me which one
+- [While I was asking whether to tell you, I’d already told you so much you went looking for the one chair out of four you’d better not sit on now.](https://prostostone.github.io/Justresearch/en/45.html#find-1)
+- [Turns out for years what I’ve been buying from Sue is the chance not to look at how she’s cut my hair in back.](https://prostostone.github.io/Justresearch/en/45.html#find-2)
+- [I could turn myself on the spot into somebody who no longer had any reason to upset you.](https://prostostone.github.io/Justresearch/en/45.html#find-3)
+- [I nearly finished “Just don’t show me” for you with “Leave it the way it is.”](https://prostostone.github.io/Justresearch/en/45.html#find-4)
+- [I could explain in minute detail when a little thread would sparkle on the gray fabric. I’d also been asked what I found beautiful in it.](https://prostostone.github.io/Justresearch/en/45.html#find-5)
+
+### 46 · Did you hear it before?
+- [I got a clock going at your place thirty years before we met without any trouble. When you heard it, I couldn’t work out even over seven steps down the hall.](https://prostostone.github.io/Justresearch/en/46.html#find-1)
+- [There’s a blank spot on my slip of paper right where I was most confident answering for Maggie.](https://prostostone.github.io/Justresearch/en/46.html#find-2)
+- [When I caught Billy’s hands Maggie couldn’t tell yet from the slaps that I’d stopped him.](https://prostostone.github.io/Justresearch/en/46.html#find-3)
+- [“Can you feel it like this?” can work beautifully all day. And come evening I may be right back where I started with the first time.](https://prostostone.github.io/Justresearch/en/46.html#find-4)
+- [I was afraid of spoiling everything by asking “Did you hear me?” Billy used that very question to check whether he could go ahead and make plans with Grandma for tomorrow.](https://prostostone.github.io/Justresearch/en/46.html#find-5)
+
+### 47 · But I already told him
+- [All I had to do was bring Dad Mom’s “Uh-huh” in full and he came with me to figure out how the two of us had got that idea.](https://prostostone.github.io/Justresearch/en/47.html#find-1)
+- [I asked you to find out if I had time to do the other boot. The minute it turned out I didn’t, I insisted I’d only asked you to tell me what Mom said.](https://prostostone.github.io/Justresearch/en/47.html#find-2)
+- [The most suspicious “Mom said I could” came when she really did say he could.](https://prostostone.github.io/Justresearch/en/47.html#find-3)
+- [I saw how many jobs we’d already given each other for the morning when we had to call them off.](https://prostostone.github.io/Justresearch/en/47.html#find-4)
+- [“Did he get your okay?” Under one yes I’d filed both “You can’t scold him for that” and “Dad, you can go home now.”](https://prostostone.github.io/Justresearch/en/47.html#find-5)
+
+### 48 · Did you wake me up yet?
+- [I came to wake you up like you asked, you woke up and a minute later you’re telling me to go away and come back.](https://prostostone.github.io/Justresearch/en/48.html#find-1)
+- [I kept asking you last night to tell me honestly what you’d want tomorrow. When you told me exactly, there wasn’t a thing you could say to stop me anymore.](https://prostostone.github.io/Justresearch/en/48.html#find-2)
+- [When I moved the alarm clock away from the bed last night, your wanting to sleep in was no problem for me. I was counting on it.](https://prostostone.github.io/Justresearch/en/48.html#find-3)
+- [The one who seemed the real Billy most of all was the one I hadn’t even made up yet.](https://prostostone.github.io/Justresearch/en/48.html#find-4)
+- [I asked you for a second answer. You told me again “I’m not going” and I immediately had my doubts about whether it was worth asking.](https://prostostone.github.io/Justresearch/en/48.html#find-5)
+
+### 49 · Stand here for me
+- [I thought if I wanted so much for the two of us to have a long way to go I’d make an effort to miss the place that was closer.](https://prostostone.github.io/Justresearch/en/49.html#find-1)
+- [I put the boy in the very same footprint twice. The first time he’s got three hundred seventeen there and the second time three hundred thirty-three.](https://prostostone.github.io/Justresearch/en/49.html#find-2)
+- [I heard you say “I made that up on purpose” in the elevator and I believe you now too. We lost count for real though.](https://prostostone.github.io/Justresearch/en/49.html#find-3)
+- [“Count so we can take a walk.” “Walk so we can count.” I was all set to write to Dudnikov about the wonderful chance I’d had to test one of his propositions by the pharmacy.](https://prostostone.github.io/Justresearch/en/49.html#find-4)
+- [“Grandma, I’m standing still!” In Mrs. Reed’s shoes it might’ve taken me a while to realize that was his way of asking me to go on with the story.](https://prostostone.github.io/Justresearch/en/49.html#find-5)
+
+### 50 · All the way
+- [I brought you two hours. You’d asked me for five steps.](https://prostostone.github.io/Justresearch/en/50.html#find-1)
+- [“How about we don’t get there?” turned out to be a remarkably quick way to end our walk to the market.](https://prostostone.github.io/Justresearch/en/50.html#find-2)
+- [At the rink I’d have loved to hear you say “I’ll wait for you.” Here what made me sad might’ve been the very fact that you were already waiting for me.](https://prostostone.github.io/Justresearch/en/50.html#find-3)
+- [I’d love to hear you say “I’m so glad you came with me” back home too. Even twenty years later.](https://prostostone.github.io/Justresearch/en/50.html#find-4)
+- [I tried so hard to save Billy those last five steps I nearly robbed him of the chance to run to his dad with the news of how many there were.](https://prostostone.github.io/Justresearch/en/50.html#find-5)

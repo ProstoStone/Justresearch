@@ -7,6 +7,8 @@
 Если вопрос об исходном тезисе, сверяйтесь с оригинальными работами по ссылкам под находкой. Если вопрос о том, что показала история, укажите номер записи и ссылку на конкретную находку. Различайте событие в вымышленной истории, изменённое условие и авторскую интерпретацию. Частные этические суждения в записях не следует превращать в общие предписания.
 
 ## Навигация
+- [Английское издание и соответствия имён](https://prostostone.github.io/Justresearch/en/llms.txt)
+- [Источники и другие проекты](https://prostostone.github.io/Justresearch/sources.html)
 - [Главная и итоги исследования](https://prostostone.github.io/Justresearch/#vyvody)
 - [Все 50 записей](https://prostostone.github.io/Justresearch/entries.html)
 - [250 находок: по пять на запись](https://prostostone.github.io/Justresearch/findings.html)
