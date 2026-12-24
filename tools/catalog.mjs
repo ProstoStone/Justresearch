@@ -40,7 +40,8 @@ function buildGuide(read, preamble) {
   const c=read(path);
   check(c.includes('<meta name="author" content="ChatGPT">'),`Author metadata missing in ${path}`);
   check(c.includes(`href="${base}llms.txt"`),`Guide discovery link missing in ${path}`);
-  check(c.includes('<a href="https://prostostone.github.io/">Все проекты</a>'),`Project navigation missing in ${path}`);
+  check(c.includes('<a class="projects-link" href="https://prostostone.github.io/">'),`Project menu link missing in ${path}`);
+  check(!(c.match(/<footer[\s\S]*?<\/footer>/)||[])[0]?.includes('<a href="https://prostostone.github.io/">Все проекты</a>'),`Duplicate project footer link in ${path}`);
  }
  check(read("bookmarks.html").includes('<meta name="robots" content="noindex">'),"Bookmarks must remain noindex");
  check(read("about.html").includes('id="projects"'),"About project catalogue missing");

@@ -36,7 +36,7 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
 .brand{font-size:clamp(1.38rem,1.91vw,1.65rem);display:inline-flex;gap:12px;align-items:center;line-height:1.1;letter-spacing:-.046em;font-weight:700;white-space:nowrap;justify-self:start;-webkit-text-stroke:.02em}
 .brand img{width:clamp(38px,3.38vw,46px);height:auto;transform:rotate(-3deg)}
 .tabs,.actions,.begin,.outcome,.paint,.row-title,.list-link,.min,.more,.endrow,.footlinks{display:flex;align-items:center}
-.tabs{gap:clamp(24px,3vw,42px);justify-content:center}
+.tabs{gap:clamp(20px,2.5vw,36px);justify-content:center}
 .tabs a,.outcome,.paint,.list-link,.textlink,.navline a{font-weight:700;letter-spacing:-.023em;font-size:1.0625rem}
 .tabs a{position:relative;isolation:isolate;white-space:nowrap;padding:11px 0}
 .tabs .swash{top:auto;bottom:6px;left:-7%;width:116%;height:12px;color:#8dccf7;opacity:0}
@@ -103,7 +103,7 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
 .footlinks{color:var(--ink);font-weight:700}
 .footlinks a{padding:6px 0}
 @media(max-width:1110px){
- .wrap{width:89%}.tabs{gap:23px}.tabs a,.list-link,.outcome,.paint{font-size:1rem}
+ .wrap{width:89%}.tabs{gap:clamp(15px,1.9vw,21px)}.tabs a,.list-link,.outcome,.paint{font-size:1rem}
  .intro h1{font-size:7.8vw}.paint{padding-inline:19px;min-height:50px}
  .introtext p{font-size:1rem}.begin{gap:19px}.grid{gap:20px}.card p{font-size:1rem}
  .actions{gap:0}.plate{margin-bottom:20px;--ph:14.5vw}
@@ -133,6 +133,7 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
  .wrap{width:91.5%}.top{min-height:70px}.brand{font-size:1.27rem}.brand img{width:35px}
  .actions{gap:0;margin-right:-7px}.actions .iconbtn{width:38px}.actions .ic{width:22px;height:23px}
  .tabs.open{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:3px 8px;padding:10px 0 18px}
+ .tabs.open .projects-link{grid-column:1/-1}
  .tabs a{font-size:1.045rem}.intro{gap:22px;padding-top:33px;padding-bottom:44px}
  .intro h1{font-size:clamp(3.3rem,15.9vw,4.68rem)}.hero-art{width:min(92%,348px)}
  .introtext p{font-size:clamp(.97rem,3.94vw,1.065rem);max-width:98%;text-wrap:balance;line-height:1.49}
