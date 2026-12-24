@@ -21,6 +21,32 @@
 <link rel="preload" href="fonts/400Regular.woff" as="font" type="font/woff" crossorigin>
 <script>if(location.hash==="#about")location.replace("about.html");else if(["#dva-chasa","#itog","#title","#itog-heading"].includes(location.hash))location.replace("01.html"+location.search+location.hash)</script>
 <link rel="stylesheet" href="style.css?v=50b">
+<style id="portal-return-local">
+/* Contextual breadcrumb: use the site's own link typography and leave the normal layout intact. */
+[data-portal-return-anchor]{position:relative}
+[data-portal-return-anchor] > #mf-portal-return{
+  color:var(--sea)!important;
+  font-family:Manrope,Arial,sans-serif!important;
+  font-size:.94rem!important;
+  font-weight:700!important;
+  line-height:1.2!important;
+  padding:0 6px 0 0!important;
+  border:0!important;
+  border-radius:3px!important;
+  background:transparent!important;
+  opacity:1;
+  transition:color .15s ease;
+}
+@media(hover:hover){
+  [data-portal-return-anchor] > #mf-portal-return:hover{color:#13498a!important;text-decoration:underline!important;text-underline-offset:.2em}
+}
+@media(min-width:791px){
+  [data-portal-return-anchor] > #mf-portal-return{position:absolute;inset-block-start:4px;inset-inline-start:0;z-index:2}
+}
+@media(max-width:790px){
+  [data-portal-return-anchor] > #mf-portal-return{min-height:44px}
+}
+</style>
 <script defer src="app.js?v=50b"></script>
 <script defer src="https://prostostone.github.io/portal-return.js"></script></head>
 <body class="view-index" data-entry="">
