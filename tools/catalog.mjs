@@ -41,6 +41,9 @@ function buildGuide(read, preamble) {
   check(c.includes('<meta name="author" content="ChatGPT">'),`Author metadata missing in ${path}`);
   check(c.includes(`href="${base}llms.txt"`),`Guide discovery link missing in ${path}`);
   check(c.includes('<a class="projects-link" href="https://prostostone.github.io/">'),`Project menu link missing in ${path}`);
+  const menu=(c.match(/<nav class="tabs" id="tabs" aria-label="Навигация">[\s\S]*?<\/nav>/)||[])[0]||'';
+  check((menu.match(/<a\b/g)||[]).length===4&&!menu.includes('href="index.html"'),`Expected four menu items without a duplicate home link in ${path}`);
+  check(c.includes('<a class="brand" href="index.html"'),`Clickable home brand missing in ${path}`);
   check(!(c.match(/<footer[\s\S]*?<\/footer>/)||[])[0]?.includes('<a href="https://prostostone.github.io/">Все проекты</a>'),`Duplicate project footer link in ${path}`);
  }
  check(read("bookmarks.html").includes('<meta name="robots" content="noindex">'),"Bookmarks must remain noindex");
