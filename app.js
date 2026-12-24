@@ -131,7 +131,7 @@ if(filt){
  addEventListener('pageshow',()=>{if(filt.value)filter()});
 }
 if(!entry)return;
-const art=one('.storyart'),frames=one('.frames'),parts=all('.frame',frames),mode=one('.mode'),small=matchMedia('(max-width:740px)');
+const art=one('.storyart'),frames=one('.frames'),parts=all('.frame',frames),mode=one('.mode');
 const before=one('[data-dir="-1"]'),after=one('[data-dir="1"]');
 function position(){return frames.clientWidth?Math.max(0,Math.min(parts.length-1,Math.round(frames.scrollLeft/frames.clientWidth))):0}
 function count(){
@@ -149,8 +149,7 @@ function displayFrames(flag){
  count();
 }
 mode.onclick=()=>displayFrames(!art.classList.contains('is-frames'));
-small.addEventListener('change',()=>displayFrames(small.matches));
-displayFrames(small.matches);
+displayFrames(false);
 frames.addEventListener('scroll',count,{passive:true});
 addEventListener('resize',count);
 before.onclick=()=>changeFrame(-1);after.onclick=()=>changeFrame(1);
