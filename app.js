@@ -14,13 +14,6 @@ function showMenu(open){tabs.classList.toggle('open',open);burger.setAttribute('
 burger.onclick=()=>showMenu(!tabs.classList.contains('open'));
 document.addEventListener('click',e=>{if(!burger.contains(e.target))showMenu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&tabs.classList.contains('open')){showMenu(false);burger.focus()}});
-for(const button of all('[data-random]')){
- button.onclick=()=>{
-  const pool=catalog.filter(d=>d.id!==entry);
-  const rec=pool[Math.floor(Math.random()*pool.length)];
-  location.href=rec.id+'.html';
- }
-}
 for(const dlg of all('dialog')){
  one('[data-close]',dlg).onclick=()=>dlg.close();
  dlg.addEventListener('click',e=>{
