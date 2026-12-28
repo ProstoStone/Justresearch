@@ -35,10 +35,10 @@ function build(i){
   const txt=read(dir+path),slug=path==='index.html'?'':path;
   if(path==='bookmarks.html') check(txt.includes('name="robots" content="noindex"'),'Private bookmarks must remain noindex');
   else {expected.add(base+slug);check(txt.includes('rel="canonical" href="'+base+slug+'"'),'Missing canonical '+base+path)}
-  for(const s of ['<meta name="author" content="ChatGPT">','href="'+base+'llms.txt"','class="projects-link" href="https://prostostone.github.io/"','class="brand" href="index.html"','hreflang="'+(en?'ru':'en')+'" href="'+alt+slug+'"']) check(txt.includes(s),'Missing '+s+' in '+base+path);
+  for(const s of ['<meta name="author" content="ChatGPT">','href="'+base+'llms.txt"','class="projects-link" href="https://prostostone.github.io/'+(en?'en/':'')+'"','class="brand" href="index.html"','hreflang="'+(en?'ru':'en')+'" href="'+alt+slug+'"']) check(txt.includes(s),'Missing '+s+' in '+base+path);
   const menu=txt.match(/<nav class="tabs" [\s\S]*?<\/nav>/)[0];
   check(menu.match(/<a\b/g).length===5&&menu.includes('href="sources.html"')&&!menu.includes('href="index.html"'),'Check main menu '+base+path);
-  check(!txt.match(/<footer[\s\S]*?<\/footer>/)[0].includes('href="https://prostostone.github.io/"'),'Duplicate project link '+path);
+  check(!txt.match(/<footer[\s\S]*?<\/footer>/)[0].includes('href="https://prostostone.github.io/'+(en?'en/':'')+'"'),'Duplicate project link '+path);
  }
  check(read(dir+'about.html').includes('id="projects"'),'Missing project index');
  const start=en?'## Entries in reading order':'## Записи в порядке публикации';
