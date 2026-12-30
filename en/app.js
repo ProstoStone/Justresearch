@@ -5,11 +5,57 @@ const catalog=[{"id":"01","title":"You had two whole hours","blurb":"Olivia had 
 const one=(s,r=document)=>r.querySelector(s),all=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const entry=document.body.dataset.entry;
 const langSwitch=one(".lang");
-function languageLink(){langSwitch.hash=/^#(?:find-[1-5]|part-\d+|itog|story|vyvody|n\d\d|conclusion|left-frame|people-\d\d|title)$/.test(location.hash)?location.hash:""}
-languageLink();addEventListener("hashchange",languageLink);
 const lookup=new Map(catalog.map(s=>[s.id,s]));
 const get=(key,fallback)=>{try{return JSON.parse(localStorage.getItem('ordinary.'+key))??fallback}catch{return fallback}};
 const store=(key,value)=>{try{localStorage.setItem('ordinary.'+key,JSON.stringify(value));return true}catch{return false}};
+// Shared cursor; keep the old language-specific keys intact for migration.
+const readingLang=document.documentElement.lang==='en'?'en':'ru';
+const otherLang=readingLang==='ru'?'en':'ru';
+const legacyKey=lang=>lang==='ru'?'resume':'resume-en';
+const resumeTag=/^(?:read-\d+|part-\d+|find-[1-5]|story|itog)$/;
+// Only ranges whose paragraph counts/offsets differ between the existing translations.
+const paragraphRanges={"14":[["part-6",58,74,58,76],["part-7",75,89,77,91]],"16":[["part-1",7,16,7,18],["part-2",17,25,19,27],["part-3",26,35,28,37],["part-4",36,47,38,49],["part-5",48,59,50,61],["part-6",60,69,62,72],["part-7",70,76,73,79]],"20":[["part-6",54,67,54,66],["part-7",68,85,67,84],["part-8",86,90,85,89]],"28":[["part-4",51,64,51,63],["part-5",65,74,64,73],["part-6",75,90,74,89],["part-7",91,105,90,104],["part-8",106,114,105,112]],"29":[["story",1,6,1,4],["part-1",7,16,5,14],["part-2",17,29,15,27],["part-3",30,47,28,45],["part-4",48,57,46,55],["part-5",58,71,56,69],["part-6",72,80,70,78],["part-7",81,89,79,87],["part-8",90,103,88,101],["part-9",104,114,102,112]],"31":[["part-1",6,17,6,18],["part-2",18,32,19,33],["part-3",33,46,34,47],["part-4",47,58,48,59],["part-5",59,74,60,75],["part-6",75,89,76,90],["part-7",90,108,91,109],["part-8",109,113,110,114]],"32":[["part-10",94,112,94,111],["part-11",113,128,112,127],["part-12",129,139,128,138],["part-13",140,148,139,147]],"34":[["part-11",124,138,124,137],["part-12",139,147,138,146]],"40":[["part-5",44,59,44,56],["part-6",60,68,57,65],["part-7",69,77,66,74],["part-8",78,81,75,78]],"50":[["story",1,7,1,8],["part-1",8,20,9,21],["part-2",21,30,22,31],["part-3",31,41,32,42],["part-4",42,51,43,53],["part-5",52,73,54,75],["part-6",74,86,76,88],["part-7",87,99,89,101],["part-8",100,109,102,111],["part-9",110,123,112,125],["part-10",124,145,126,147],["part-11",146,158,148,160],["part-12",159,174,161,176],["part-13",175,193,177,195],["part-15",194,216,196,218]],"04":[["story",1,4,1,3],["part-1",5,14,4,13],["part-2",15,23,14,22],["part-3",24,29,23,28],["part-4",30,38,29,37],["part-5",39,43,38,42]]};
+function translateAnchor(id,tag,from,to){
+ if(from===to||!/^read-\d+$/.test(tag))return tag;
+ const n=Number(tag.slice(5));
+ for(const [section,ruStart,ruEnd,enStart,enEnd] of paragraphRanges[id]||[]){
+  const [start,end,targetStart,targetEnd]=from==='ru'?[ruStart,ruEnd,enStart,enEnd]:[enStart,enEnd,ruStart,ruEnd];
+  if(n>=start&&n<=end)return end-start===targetEnd-targetStart?'read-'+(targetStart+n-start):section;
+ }
+ return tag;
+}
+function validResume(value,lang){
+ if(!lookup.has(value?.id))return null;
+ return {id:value.id,tag:resumeTag.test(value.tag)?value.tag:'story',lang:lang|| (value.lang==='en'?'en':'ru')};
+}
+function readResume(){
+ const shared=validResume(get('resume-shared',null));
+ if(shared)return shared;
+ const own=validResume(get(legacyKey(readingLang),null),readingLang);
+ const other=validResume(get(legacyKey(otherLang),null),otherLang);
+ const cursor=own||other;
+ if(cursor)store('resume-shared',cursor);
+ return cursor;
+}
+function saveResume(id,tag){
+ const cursor={id,tag,lang:readingLang};
+ store('resume-shared',cursor);
+ return cursor;
+}
+// A translated resume may fall back to the corresponding section. Keep the
+// original exact cursor until the reader actually interacts with the new page.
+const initialResume=entry?readResume():null;
+let protectedResume=initialResume&&initialResume.id===entry&&initialResume.lang!==readingLang&&
+ location.hash==='#'+translateAnchor(entry,initialResume.tag,initialResume.lang,readingLang)?initialResume:null;
+function languageLink(cursor=null){
+ const hash=location.hash;
+ if(protectedResume){langSwitch.hash='#'+protectedResume.tag;return}
+ if(cursor&&cursor.id===entry){langSwitch.hash='#'+translateAnchor(entry,cursor.tag,readingLang,otherLang);return}
+ langSwitch.hash=/^#(?:read-\d+|find-[1-5]|part-\d+|itog|story|vyvody|n\d\d|conclusion|left-frame|people-\d\d|title)$/.test(hash)?
+ '#'+translateAnchor(entry,hash.slice(1),readingLang,otherLang):'';
+}
+languageLink();
+addEventListener('hashchange',()=>{protectedResume=null;languageLink()});
 const msg=one('.toast');let timer;
 function announce(s){msg.textContent=s;clearTimeout(timer);timer=setTimeout(()=>{msg.textContent=''},2000)}
 const burger=one('.burger'),tabs=one('#tabs');
@@ -57,10 +103,10 @@ all('[data-save]').forEach(btn=>btn.onclick=()=>{
 syncPins();
 function recall(){
  const host=one('#continue');if(!host)return;
- const cursor=get('resume-en',{}),rec=lookup.get(cursor.id);host.replaceChildren();
+ const cursor=readResume(),rec=lookup.get(cursor?.id);host.replaceChildren();host.hidden=true;
  if(!rec)return;
  const line=document.createElement('div'),action=document.createElement('a');
- const anchor=/^(?:read-\d+|part-\d+|find-[1-5]|story|itog)$/.test(cursor.tag)?cursor.tag:'story';
+ const anchor=translateAnchor(cursor.id,cursor.tag,cursor.lang,readingLang);
  action.href=rec.id+'.html#'+anchor;
  action.textContent=rec.id+' · '+rec.title;
  line.className='resume';line.append('Continue reading',action);
@@ -195,7 +241,16 @@ deepLink();addEventListener('hashchange',deepLink);
 const progress=one('.progress'),up=one('.reading-tools');
 const landmarks=all(':scope > [id],.finding,.coda > [id]',prose);
 let updating=false,saveTimer;
+function releaseResume(){
+ if(!protectedResume)return;
+ protectedResume=null;languageLink();
+}
+addEventListener('wheel',e=>{if(!e.target.closest?.('dialog'))releaseResume()},{passive:true});
+addEventListener('touchmove',e=>{if(!e.target.closest?.('dialog'))releaseResume()},{passive:true});
+addEventListener('keydown',e=>{if(['ArrowDown','ArrowUp','PageDown','PageUp','Home','End',' '].includes(e.key)&&!e.target.closest?.('input,textarea,button,dialog,[contenteditable]'))releaseResume()});
+addEventListener('pointerdown',e=>{if(e.clientX>=document.documentElement.clientWidth)releaseResume()});
 function remember(){
+ if(protectedResume)return;
  const box=prose.getBoundingClientRect();
  if(box.top>innerHeight*.45||box.bottom<0)return;
  let tag='story';
@@ -203,8 +258,8 @@ function remember(){
   if(item.getBoundingClientRect().top>innerHeight*.22)break;
   tag=item.id;
  }
- if(box.bottom<innerHeight*.79&&Number(entry)<50){store('resume-en',{id:catalog[Number(entry)].id,tag:'story'});return}
- store('resume-en',{id:entry,tag});
+ if(box.bottom<innerHeight*.79&&Number(entry)<50){saveResume(catalog[Number(entry)].id,'story');return}
+ languageLink(saveResume(entry,tag));
 }
 function update(){
  const box=prose.getBoundingClientRect();
