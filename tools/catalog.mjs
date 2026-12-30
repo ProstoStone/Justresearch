@@ -42,9 +42,11 @@ function build(i){
   const common=footer.split('<div class="es-footer-common">')[1]??'';
   const commonLinks=[...common.matchAll(/<a href="([^"]+)"/g)].map(m=>decode(m[1]));
   const expectedCommon=[en?'/en/':'/','/Monophenomenalism/index.html',en?'/map/en.html':'/map/','/search/','/Monophenomenalism/texts.html','/Monophenomenalism/preprints.html','/Monophenomenalism/zenodo.html','/Monophenomenalism/philarchive.html','https://orcid.org/0009-0003-2894-7386','https://philpeople.org/profiles/roman-dudnikov','/ai_guide_ru.txt','/ai_guide_en.txt','/llms.txt','/projects/catalog.json','/workspace/#lang='+(en?'en':'ru')+'&section=start'];
-  check(footer.startsWith('<footer class="ecosystem-footer wrap end">')&&commonLinks.length===expectedCommon.length&&commonLinks.every((x,j)=>x===expectedCommon[j]),'Ecosystem footer link mismatch '+base+path);
-  for(const href of ['#top','entries.html','about.html','sources.html']) check(footer.split('<div class="es-footer-common">')[0].includes('href="'+href+'"'),'Missing local footer link '+base+path);
-  check(txt.includes('href="https://prostostone.github.io/assets/ecosystem-footer.css"'),'Missing shared footer stylesheet '+base+path);
+  check(footer.startsWith('<footer class="ecosystem-footer wrap">')&&commonLinks.length===expectedCommon.length&&commonLinks.every((x,j)=>x===expectedCommon[j]),'Ecosystem footer link mismatch '+base+path);
+  const tools=txt.match(/<div class="ecosystem-footer-tools wrap end">[\s\S]*?<\/div>(?=<footer class="ecosystem-footer wrap">)/)?.[0]??'';
+  const localLinks=[...tools.matchAll(/<a href="([^"]+)"/g)].map(m=>m[1]);
+  check(localLinks.join('|')==='entries.html|about.html|sources.html'&&tools.includes('class="es-footer-to-top foot-top" href="#top"')&&!footer.includes('href="#top"'),'Missing or duplicate footer tools '+base+path);
+  check(txt.includes('href="https://prostostone.github.io/assets/ecosystem-footer.css?v=2"'),'Missing shared footer stylesheet '+base+path);
  }
  check(read(dir+'about.html').includes('id="projects"'),'Missing project index');
  const start=en?'## Entries in reading order':'## Записи в порядке публикации';

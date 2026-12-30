@@ -560,7 +560,12 @@ button.whole{width:100%;color:var(--ink)}
 :lang(en) .zoom-body.actual .sheet{width:min(185vw,1800px)}
 @media(max-width:700px){:lang(en) .zoom-body.actual .sheet{width:min(245vw,1560px)}}
 
-/* Shared ecosystem footer: retain the hand-drawn separator and local palette. */
-footer.end.ecosystem-footer{border-top:0;color:var(--grey)}
-footer.end.ecosystem-footer .es-footer-local-title{color:var(--ink)}
-footer.end.ecosystem-footer .es-footer-local-links a{color:var(--ink);font-weight:700}
+/* Keep the hand-drawn separator and bird over the separate site tools row. */
+.ecosystem-footer-tools.end{border-top:0;color:var(--grey);margin-block-start:110px}
+@media(max-width:790px){.ecosystem-footer-tools.end{margin-block-start:82px}}
+@media(max-width:600px){.ecosystem-footer-tools.end{margin-block-start:72px}}
+.ecosystem-footer-tools.end .es-footer-tools-links a,.ecosystem-footer-tools.end .es-footer-to-top{color:var(--ink);font-weight:700}
+footer.wrap.ecosystem-footer{color:var(--grey)}
+footer.wrap.ecosystem-footer .es-footer-local-title{color:var(--ink);text-decoration:none}
+footer.wrap.ecosystem-footer .es-footer-local-note{display:block}
+@media print{.ecosystem-footer-tools{display:none}}
