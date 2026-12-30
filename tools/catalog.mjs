@@ -38,7 +38,13 @@ function build(i){
   for(const s of ['<meta name="author" content="ChatGPT">','href="'+base+'llms.txt"','class="projects-link" href="https://prostostone.github.io/'+(en?'en/':'')+'"','class="brand" href="index.html"','hreflang="'+(en?'ru':'en')+'" href="'+alt+slug+'"']) check(txt.includes(s),'Missing '+s+' in '+base+path);
   const menu=txt.match(/<nav class="tabs" [\s\S]*?<\/nav>/)[0];
   check(menu.match(/<a\b/g).length===5&&menu.includes('href="sources.html"')&&!menu.includes('href="index.html"'),'Check main menu '+base+path);
-  check(!txt.match(/<footer[\s\S]*?<\/footer>/)[0].includes('href="https://prostostone.github.io/'+(en?'en/':'')+'"'),'Duplicate project link '+path);
+  const footer=txt.match(/<footer[\s\S]*?<\/footer>/)?.[0]??'';
+  const common=footer.split('<div class="es-footer-common">')[1]??'';
+  const commonLinks=[...common.matchAll(/<a href="([^"]+)"/g)].map(m=>decode(m[1]));
+  const expectedCommon=[en?'/en/':'/','/Monophenomenalism/index.html',en?'/map/en.html':'/map/','/search/','/Monophenomenalism/texts.html','/Monophenomenalism/preprints.html','/Monophenomenalism/zenodo.html','/Monophenomenalism/philarchive.html','https://orcid.org/0009-0003-2894-7386','https://philpeople.org/profiles/roman-dudnikov','/ai_guide_ru.txt','/ai_guide_en.txt','/llms.txt','/projects/catalog.json','/workspace/#lang='+(en?'en':'ru')+'&section=start'];
+  check(footer.startsWith('<footer class="ecosystem-footer wrap end">')&&commonLinks.length===expectedCommon.length&&commonLinks.every((x,j)=>x===expectedCommon[j]),'Ecosystem footer link mismatch '+base+path);
+  for(const href of ['#top','entries.html','about.html','sources.html']) check(footer.split('<div class="es-footer-common">')[0].includes('href="'+href+'"'),'Missing local footer link '+base+path);
+  check(txt.includes('href="https://prostostone.github.io/assets/ecosystem-footer.css"'),'Missing shared footer stylesheet '+base+path);
  }
  check(read(dir+'about.html').includes('id="projects"'),'Missing project index');
  const start=en?'## Entries in reading order':'## Записи в порядке публикации';

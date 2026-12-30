@@ -559,3 +559,8 @@ button.whole{width:100%;color:var(--ink)}
 .ref-site>div{min-width:0;overflow-wrap:anywhere}
 :lang(en) .zoom-body.actual .sheet{width:min(185vw,1800px)}
 @media(max-width:700px){:lang(en) .zoom-body.actual .sheet{width:min(245vw,1560px)}}
+
+/* Shared ecosystem footer: retain the hand-drawn separator and local palette. */
+footer.end.ecosystem-footer{border-top:0;color:var(--grey)}
+footer.end.ecosystem-footer .es-footer-local-title{color:var(--ink)}
+footer.end.ecosystem-footer .es-footer-local-links a{color:var(--ink);font-weight:700}
