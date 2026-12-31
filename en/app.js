@@ -60,7 +60,7 @@ const msg=one('.toast');let timer;
 function announce(s){msg.textContent=s;clearTimeout(timer);timer=setTimeout(()=>{msg.textContent=''},2000)}
 const burger=one('.burger'),tabs=one('#tabs');
 function showMenu(open){tabs.classList.toggle('open',open);burger.setAttribute('aria-expanded',String(open))}
-burger.onclick=()=>showMenu(!tabs.classList.contains('open'));
+burger.onclick=e=>{const open=!tabs.classList.contains('open');showMenu(open);if(open&&e.detail===0)one('a',tabs)?.focus()};
 document.addEventListener('click',e=>{if(!burger.contains(e.target))showMenu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&tabs.classList.contains('open')){showMenu(false);burger.focus()}});
 for(const dlg of all('dialog')){
