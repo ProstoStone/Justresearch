@@ -42,20 +42,29 @@ function saveResume(id,tag){
  store('resume-shared',cursor);
  return cursor;
 }
-// A translated resume may fall back to the corresponding section. Keep the
-// original exact cursor until the reader actually interacts with the new page.
-const initialResume=entry?readResume():null;
-let protectedResume=initialResume&&initialResume.id===entry&&initialResume.lang!==readingLang&&
- location.hash==='#'+translateAnchor(entry,initialResume.tag,initialResume.lang,readingLang)?initialResume:null;
+// Preserve explicit reading anchors and translated section fallbacks until
+// the reader actually interacts with the page. Initial layout/scroll must not
+// replace the exact cursor with a nearby paragraph.
+function explicitResume(preserveTranslated=false){
+ const tag=location.hash.slice(1);
+ if(!entry||!resumeTag.test(tag)||!document.getElementById(tag))return null;
+ const previous=preserveTranslated?readResume():null;
+ if(previous&&previous.id===entry&&previous.lang!==readingLang&&
+  tag===translateAnchor(entry,previous.tag,previous.lang,readingLang))return previous;
+ return saveResume(entry,tag);
+}
+let protectedResume=explicitResume(true);
 function languageLink(cursor=null){
  const hash=location.hash;
- if(protectedResume){langSwitch.hash='#'+protectedResume.tag;return}
+ if(protectedResume){
+  langSwitch.hash='#'+translateAnchor(entry,protectedResume.tag,protectedResume.lang,otherLang);return
+ }
  if(cursor&&cursor.id===entry){langSwitch.hash='#'+translateAnchor(entry,cursor.tag,readingLang,otherLang);return}
  langSwitch.hash=/^#(?:read-\d+|find-[1-5]|part-\d+|itog|story|vyvody|n\d\d|conclusion|left-frame|people-\d\d|title)$/.test(hash)?
  '#'+translateAnchor(entry,hash.slice(1),readingLang,otherLang):'';
 }
 languageLink();
-addEventListener('hashchange',()=>{protectedResume=null;languageLink()});
+addEventListener('hashchange',()=>{protectedResume=explicitResume();languageLink()});
 const msg=one('.toast');let timer;
 function announce(s){msg.textContent=s;clearTimeout(timer);timer=setTimeout(()=>{msg.textContent=''},2000)}
 const burger=one('.burger'),tabs=one('#tabs');
